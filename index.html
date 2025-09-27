@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CapCut Pro</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: url('logo.jpg') no-repeat center center fixed; /* هنا حط صورة الخلفية */
+      background-size: cover;
+      color: #fff;
+      text-align: center;
+    }
+
+    .container {
+      background: rgba(0,0,0,0.7);
+      padding: 20px;
+      margin: 30px auto;
+      max-width: 400px;
+      border-radius: 20px;
+      box-shadow: 0 0 25px rgba(0,0,0,0.9);
+    }
+
+    .logo {
+      width: 120px;
+      margin: 20px auto;
+      display: block;
+    }
+
+    h1 {
+      font-size: 28px;
+      margin: 10px 0;
+      color: #00eaff;
+      text-shadow: 0 0 8px #00eaff;
+    }
+
+    .version {
+      font-size: 18px;
+      margin-bottom: 20px;
+      color: #7CFC00;
+    }
+
+    .features {
+      text-align: right;
+      font-size: 16px;
+      line-height: 2;
+      background: #111;
+      padding: 15px;
+      border-radius: 12px;
+      margin-bottom: 20px;
+    }
+
+    .download-btn {
+      display: inline-block;
+      padding: 12px 40px;
+      background: linear-gradient(90deg, #ff00ff, #00eaff);
+      color: #fff;
+      font-size: 18px;
+      font-weight: bold;
+      border: none;
+      border-radius: 25px;
+      text-decoration: none;
+      box-shadow: 0 0 15px rgba(0,0,0,0.8);
+      transition: 0.3s;
+    }
+
+    .download-btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 25px rgba(255,255,255,0.6);
+    }
+  </style>
+</head>
+<body>
+  <img src="logo.jpg" alt="CapCut Logo" class="logo">
+  <h1>CapCut Pro 💎</h1>
+  <div class="version">الإصدار: v17.0.0 🏅</div>
+
+  <div class="container">
+    <div class="features">
+      ✨ المميزات:<br>
+      ✅ تفعيل كامل للاشتراك برو<br>
+      ✅ إزالة العلامة المائية نهائيًا<br>
+      ✅ إصلاح جميع مشاكل الاتصال بالإنترنت<br>
+      ✅ فتح قسم القوالب 🔒<br>
+      ✅ حذف جميع الإعلانات 🚫
+    </div>
+
+    <a href="#" class="download-btn">تحميل</a>
+  </div>
+</body>
+</html>ne;
+    font-weight: bold;
+    box-shadow: 0 0 15px #ff00ff70, 0 0 20px #00f6ff70;
+    transition: 0.3s;
+  }
+
+  footer a:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px #ff00ff, 0 0 30px #00f6ff;
+  }
+</style>
+</head>
+<body>
+  <div id="visitor-counter">عدد الزوار: ...</div>
+
+  <div class="container">
+    <img src="https://via.placeholder.com/150" alt="CapCut Pro" class="app-image">
+    <h1>💎 CapCut Pro 💎</h1>
+    <div class="version">♻️ الإصدار: v17.0.0 🥇</div>
+    <div class="features">
+      <p>✨ المميزات:</p>
+      <p>✅ تفعيل كامل للاشتراك برو</p>
+      <p>✅ إزالة العلامة المائية نهائيًا</p>
+      <p>✅ إصلاح جميع مشاكل الاتصال بالإنترنت</p>
+      <p>✅ فتح قسم القوالب 🔓</p>
+      <p>✅ حذف جميع الإعلانات 🚫</p>
+    </div>
+    <a href="https://t.me/lllccec/17" class="download-btn" target="_blank">تحميل</a>
+  </div>
+
+  <footer>
+    <p>تم تصميم الموقع بواسطة: <strong>@R_H_A_k</strong></p>
+    <a href="https://t.me/R_H_A_k" target="_blank">📩 تواصل</a>
+  </footer>
+
+  <script>
+    // عداد الزوار يبدأ من 231
+    const counterDiv = document.getElementById('visitor-counter');
+    fetch('https://api.countapi.xyz/update/capcutpro-page/visits?amount=1')
+      .then(res => res.json())
+      .then(data => {
+        counterDiv.textContent = 'عدد الزوار: ' + (231 + data.value);
+      })
+      .catch(err => {
+        counterDiv.textContent = 'عدد الزوار: 231';
+        console.error(err);
+      });
+  </script>
+</body>
+</html>iv');
+        card.className='app-card';
+        card.innerHTML=`
+            <img src="${app.img}" alt="${app.name}">
+            <h3>${app.name}</h3>
+            <a href="${app.link}" target="_blank">تحميل</a>
+        `;
+        container.appendChild(card);
+    });
+});
+</script>
+
+</body>
+</html> answer:2},
+    // أضف باقي الأسئلة هنا أو استخدم قائمة 30 سؤال
+];
+let q1current = 0;
+let q1score = 0;
+
+function showQuestion1(){
+    if(q1current < q1list.length){
+        const q = q1list[q1current];
+        document.getElementById('q1').innerText = q.q;
+        for(let i=0;i<4;i++){
+            document.getElementById('q1opt'+i).innerText = q.options[i];
+        }
+        document.getElementById('score1').innerText = "النقاط: " + q1score;
+    } else {
+        document.getElementById('quiz1-container').innerHTML = `<h2>انتهت الأسئلة!</h2><div class="score">نقاطك: ${q1score} / ${q1list.length}</div>`;
+    }
+}
+
+function checkAnswer1(selected){
+    if(selected === q1list[q1current].answer) q1score++;
+    q1current++;
+    showQuestion1();
+}
+
+// بدء أول سؤال تلقائي عند عرض القسم
+document.getElementById('quiz1').addEventListener('click', ()=>showQuestion1(), {once:true});
+
+// --------- فعالية التلميحات ------------
+const hintlist = [
+    {hint:"أنا أعيش في المزرعة وأعطي الحليب", options:["خنزير","حصان","بقرة","ذئب","دجاجة"], answer:2},
+    {hint:"أصفر ولذيذ، أعيش على الأشجار", options:["تفاح","موز","برتقال","ليمون","أناناس"], answer:1},
+    // أضف باقي 20 سؤال هنا
+];
+let hintcurrent = 0;
+let hintscore = 0;
+
+function showHint(){
+    if(hintcurrent < hintlist.length){
+        const h = hintlist[hintcurrent];
+        document.getElementById('hint').innerText = h.hint;
+        for(let i=0;i<5;i++){
+            document.getElementById('hint'+i).innerText = h.options[i];
+        }
+        document.getElementById('score2').innerText = "النقاط: " + hintscore;
+    } else {
+        document.getElementById('quiz2-container').innerHTML = `<h2>انتهت التحديات!</h2><div class="score">نقاطك: ${hintscore} / ${hintlist.length}</div>`;
+    }
+}
+
+function checkAnswer2(selected){
+    if(selected === hintlist[hintcurrent].answer) hintscore++;
+    hintcurrent++;
+    showHint();
+}
+
+// بدء أول تلميح تلقائياً عند عرض القسم
+document.getElementById('quiz2').addEventListener('click', ()=>showHint(), {once:true});
+</script>
+
+<footer>
+    مالك الموقع: @R_H_A_k
+</footer>
+
+</body>
+</html>
